@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**6** solved · 3 problems · 0 labs · 0 math · 3 intuition
+**7** solved · 4 problems · 0 labs · 0 math · 3 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -13,6 +13,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [Calculate 2x2 Matrix Inverse](https://www.deep-ml.com/problems/8) | easy | 2026-12-23 | [solution](problems/0008-calculate-2x2-matrix-inverse) |
+| [Linear Regression Using Gradient Descent](https://www.deep-ml.com/problems/15) | easy | 2026-12-23 | [solution](problems/0015-linear-regression-using-gradient-descent) |
 | [Linear Regression Using Normal Equation](https://www.deep-ml.com/problems/14) | easy | 2026-12-23 | [solution](problems/0014-linear-regression-using-normal-equation) |
 | [Matrix times Matrix ](https://www.deep-ml.com/problems/9) | medium | 2026-12-22 | [solution](problems/0009-matrix-times-matrix) |
 
